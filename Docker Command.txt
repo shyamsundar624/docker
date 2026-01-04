@@ -1,0 +1,31 @@
+docker --version  -> To check Docker exist or not
+
+docker run   'image-name' -> To run image in docker
+
+docker images -> see all images 
+
+
+docker create hello-world  -> To Create docker image
+
+docker pull 'image-name'
+
+docker create 'image-ID' 
+
+docker ps -a  --> see the list of docker
+
+socker start 'container id'
+
+docker search jdk  --> To Search JDK
+
+docker search OpenJDK
+
+docker pull OpenJDK:22-jdk
+
+docker run 'image-ID'
+
+
+-----------------------AFter creating Docker File
+
+docker build -t shyam/rest-demo:v3 .
+
+docker run -p 8081:8081 shyam/rest-demo:v3
